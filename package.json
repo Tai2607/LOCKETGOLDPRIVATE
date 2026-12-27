@@ -1,0 +1,16 @@
+{
+  "name": "locket-gold-private-server",
+  "version": "1.0.0",
+  "description": "Private Self-Hosted Locket Gold Lifetime 2099 Server",
+  "main": "index.tsx",
+  "type": "module",
+  "scripts": {
+    "start": "bun run index.tsx",
+    "dev": "bun --watch index.tsx"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^20.11.0"
+  }
+}

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>PayloadCertificateFileName</key>
+            <string>Private Locket Gold Root CA</string>
+            <key>PayloadContent</key>
+            <data>MIIDWDCCAkCgAwIBAgIUH3mXWkkypghvhy2yl2mTxPbDqqcwDQYJKoZIhvcNAQELBQAwRDEcMBoGA1UECgwTUHJpdmF0ZSBMb2NrZXQgR29sZDEkMCIGA1UEAwwbUHJpdmF0ZSBMb2NrZXQgR29sZCBSb290IENBMB4XDTI2MTExMzE5MzI0MFoXDTM2MTExMTE5MzI0MFowRDEcMBoGA1UECgwTUHJpdmF0ZSBMb2NrZXQgR29sZDEkMCIGA1UEAwwbUHJpdmF0ZSBMb2NrZXQgR29sZCBSb290IENBMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2GIZkgbd0mKD0bVplFuz3sTHnWFB0QesuqLLYtqaTthPni8n4fYljxG8Ey/1Gi2N1pjTvKFEO6lB9cyi5tDLsh8bLRZ8KgKkYm1ZgB7hRye44qHv2ou1iQ1Vy1nNJyNu/HfTHtraP8qHrrV+1HRqvzumI3IZuGVjFOUxXsAyyGanIMJE9FS2qL80knW8ba1i3cdQx1HF7MSUjoFNS9Rep40eM5+Bl36L4LkzkcnK5pOUgpT+fcND4h8HW5zPy8AcTphubDKGQ1Gs9EuF07AYx/agc4/6/I3Qd4/Vf5mTO/S69RHLle6rL7QS9zMvzsImU6rV9SQrELYYbJoqzyPwnwIDAQABo0IwQDAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjAdBgNVHQ4EFgQUuWge+YhvFzC0xT8Qe90xGQbnXUowDQYJKoZIhvcNAQELBQADggEBAJBzbfJDXNmQJ5dT77P06JQIzARIY1TO27MTgfDf1X6IpDjC9W2UOwUh364MYtxKSLPgegB2fY31PKf+/1hu3D7XMN52aOHVVz14GTNxcVZlgyUct35/zOtu1cnurwRaL9Laq7K8cM1mZu15CFooxXPnLerCvprBE9hfb9UXmcSxKvMxZ2N2kAW1npzs7BrRRTiAJ5Blk4+BtDfCyzzhdD23MmzldvrKZVPTIvoUR8NU3VUi1GYAj0LgWavXNHy8jeWxr3AGpu8gL+tSYuRmJ0sPGIkjY6/8I7eFvlUNGKg2gPxXBYeWGmik7RWtshLUG8uQwXfJBnE2QGub80Q0fT0=</data>
+            <key>PayloadDescription</key>
+            <string>Adds Private Locket Gold CA root certificate</string>
+            <key>PayloadDisplayName</key>
+            <string>Private Locket Gold CA</string>
+            <key>PayloadIdentifier</key>
+            <string>com.apple.security.root.c1999271-db29-44c1-b711-a1065d843007</string>
+            <key>PayloadType</key>
+            <string>com.apple.security.root</string>
+            <key>PayloadUUID</key>
+            <string>c1999271-db29-44c1-b711-a1065d843007</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+        </dict>
+        <dict>
+            <key>DNSSettings</key>
+            <dict>
+                <key>DNSProtocol</key>
+                <string>HTTPS</string>
+                <key>ServerURL</key>
+                <string>https://locket-gold-server-production.up.railway.app/dns-query</string>
+                <key>ServerAddresses</key>
+                <array>
+                    <string>153.52.255.27</string>
+                </array>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>api.revenuecat.com</string>
+                    <string>firebaseremoteconfig.googleapis.com</string>
+                </array>
+            </dict>
+            <key>PayloadDescription</key>
+            <string>Private DNS-over-HTTPS via Railway (Expires 2099)</string>
+            <key>PayloadDisplayName</key>
+            <string>Locket Gold Private DNS</string>
+            <key>PayloadIdentifier</key>
+            <string>com.apple.dnsSettings.managed.44da6da1-616e-47f0-b403-4f66936856da</string>
+            <key>PayloadType</key>
+            <string>com.apple.dnsSettings.managed</string>
+            <key>PayloadUUID</key>
+            <string>44da6da1-616e-47f0-b403-4f66936856da</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+        </dict>
+    </array>
+    <key>PayloadDescription</key>
+    <string>Private Locket Gold Lifetime 2099 Profile (Railway Self-Hosted)</string>
+    <key>PayloadDisplayName</key>
+    <string>Locket Gold 2099 (Private)</string>
+    <key>PayloadIdentifier</key>
+    <string>com.private.locketgold.dns</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>8266f146-e866-41fc-985f-8b264c58a7d3</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+</dict>
+</plist>
