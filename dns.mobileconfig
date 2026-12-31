@@ -31,7 +31,7 @@
                 <string>https://locket-gold-server-production.up.railway.app/dns-query</string>
                 <key>ServerAddresses</key>
                 <array>
-                    <string>153.52.255.27</string>
+                    <string>66.33.22.226</string>
                 </array>
                 <key>SupplementalMatchDomains</key>
                 <array>
