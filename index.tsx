@@ -2,8 +2,8 @@ import https from "node:https";
 
 const PORT = Number(Bun.env.PORT || 3000);
 const TLS_PORT = 8443;
-const PROXY_IP: [number, number, number, number] = [66, 33, 22, 226];
-const PROXY_PORT = 30044;
+const PROXY_IP: [number, number, number, number] = [66, 33, 22, 230];
+const PROXY_PORT = 36658;
 
 const CA_CERT_PEM = `-----BEGIN CERTIFICATE-----
 MIIDWDCCAkCgAwIBAgIUH3mXWkkypghvhy2yl2mTxPbDqqcwDQYJKoZIhvcNAQEL
