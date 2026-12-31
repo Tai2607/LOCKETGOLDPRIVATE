@@ -112,7 +112,7 @@ const MOBILECONFIG_XML = `<?xml version="1.0" encoding="UTF-8"?>
                 <key>DNSProtocol</key>
                 <string>HTTPS</string>
                 <key>ServerURL</key>
-                <string>https://locket-gold-server-production.up.railway.app/dns-query</string>
+                <string>https://locketgoldprivate-production.up.railway.app/dns-query</string>
                 <key>ServerAddresses</key>
                 <array>
                     <string>153.52.255.27</string>
