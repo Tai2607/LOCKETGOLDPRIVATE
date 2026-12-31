@@ -115,7 +115,7 @@ const MOBILECONFIG_XML = `<?xml version="1.0" encoding="UTF-8"?>
                 <string>https://locketgoldprivate-production.up.railway.app/dns-query</string>
                 <key>ServerAddresses</key>
                 <array>
-                    <string>153.52.255.27</string>
+                    <string>66.33.22.226</string>
                 </array>
                 <key>SupplementalMatchDomains</key>
                 <array>
